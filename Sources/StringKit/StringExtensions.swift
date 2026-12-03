@@ -3,6 +3,7 @@
 //  StringKit
 //
 //  Created by Rick Street on 2023.04.11.
+//  Updated to latest Swift 12/03/2026
 //  Copyright © 2020 Rick Street. All rights reserved.
 //  Re-compiled for xCode
 //
